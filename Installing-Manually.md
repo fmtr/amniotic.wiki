@@ -18,8 +18,8 @@ the [Other Platforms](#other-platforms) section.
 To install on Raspbian, or any Debian Linux etc., first install dependencies, then the Amniotic package:
 
 ```console
-apt update -y
-apt install -y python3-pip vlc
+sudo apt update -y
+sudo apt install -y python3-pip vlc
 pip3 install amniotic
 ```
 
