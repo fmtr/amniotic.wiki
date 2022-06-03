@@ -45,6 +45,7 @@ You should now simply be able to run `~/.local/bin/amniotic`, which will connect
 Since a dedicated Amniotic device (e.g. a Pi) functions like an appliance, you might want to install as a service, so
 that restarts, running on boot etc., are handled automatically.
 
+- Ensure the current user has session lingering enabled, to allow long-running services: `loginctl enable-linger $USER`.
 - Copy the service unit file [`amniotic.service`](https://github.com/fmtr/amniotic/blob/main/amniotic.service) to `~/.config/systemd/user/amniotic.service`
 - Enable the service: `systemctl --user enable amniotic.service`. The service should now start automatically on each
   boot.
