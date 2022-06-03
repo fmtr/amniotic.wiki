@@ -28,7 +28,7 @@ Once done, you should find `amnitoic` installed in  `~/.local/bin/amniotic`
 # Config File
 
 You will need to add a config file at the path `~/.config/amniotic/config.yml`. It's primarily for adding your MQTT
-credentials. A commented example file that you can modify is [`config.example.yml`](config.example.yml).
+credentials. A commented example file that you can modify is [`config.example.yml`](https://github.com/fmtr/amniotic/blob/main/config.example.yml).
 
 # Running
 
@@ -45,7 +45,7 @@ You should now simply be able to run `~/.local/bin/amniotic`, which will connect
 Since a dedicated Amniotic device (e.g. a Pi) functions like an appliance, you might want to install as a service, so
 that restarts, running on boot etc., are handled automatically.
 
-- Copy the service unit file [`amniotic.service`](https://github.com/fmtr/amniotic/blob/main/config.example.yml) to `~/.config/systemd/user/amniotic.service`
+- Copy the service unit file [`amniotic.service`](https://github.com/fmtr/amniotic/blob/main/amniotic.service) to `~/.config/systemd/user/amniotic.service`
 - Enable the service: `systemctl --user enable amniotic.service`. The service should now start automatically on each
   boot.
 - If you want to start immediately: `systemctl --user start amniotic.service`
