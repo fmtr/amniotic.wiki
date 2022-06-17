@@ -23,7 +23,7 @@ There are two ways to add Themes:
 When running for the first time, you'll have a single theme called **Default Theme**. You can add new Themes by clicking
 the **New Theme** control, and entering a name.
 
-<figure><img src="assets/ha-new-theme.png" width="280"/><figcaption>Creating a New Theme</figcaption></figure>
+<figure><img src="assets/ha-new-theme.png" width="280"/></figure>
 
 > ℹ️ Home Assistant does not seem to provide a simple text box control.
 > So things that require text input (i.e. providing the name for a Theme, etc.) need
@@ -33,7 +33,7 @@ the **New Theme** control, and entering a name.
 The Theme can then be populated by clicking Download YouTube Link, and entering the link to an ambient sound video.
 Amniotic with then split the audio channel from the video and download it into your Theme.
 
-<figure><img src="assets/ha-download-link.png" width="280"/><figcaption>Populating a Theme from a YouTube Link</figcaption></figure>
+<figure><img src="assets/ha-download-link.png" width="280"/></figure>
 
 > ℹ️ Why YouTube?
 >
