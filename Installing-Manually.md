@@ -67,7 +67,7 @@ docker run --device /dev/snd --volume <local audio path>:/root/.local/share/amni
 Installing on **Windows** using `winget` will look (roughly) like this:
 
 ```powershell
-winget install -e --id Python.Python.3
+winget install -e --id Python.Python.3.11
 winget install -e --id VideoLAN.VLC
 pip3 install amniotic
 ```
