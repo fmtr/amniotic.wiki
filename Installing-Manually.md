@@ -19,7 +19,7 @@ To install on Raspbian, or any Debian Linux etc., first install dependencies, th
 
 ```console
 sudo apt update -y
-sudo apt install -y python3-pip vlc
+sudo apt install -y python3-pip pulseaudio vlc
 pip3 install amniotic
 ```
 
