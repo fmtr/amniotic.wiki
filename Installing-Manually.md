@@ -30,6 +30,10 @@ Once done, you should find `amnitoic` installed in  `~/.local/bin/amniotic`
 You will need to add a config file at the path `~/.config/amniotic/config.yml`. It's primarily for adding your MQTT
 credentials. A commented example file that you can modify is [`config.example.yml`](https://github.com/fmtr/amniotic/blob/main/config.example.yml).
 
+# Default Audio Directory
+
+This can be set in the Config File, as above, but by default it's the following path: `~/.local/share/amniotic`
+
 # Running
 
 You should now simply be able to run `~/.local/bin/amniotic`, which will connect to MQTT:
