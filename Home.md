@@ -1,11 +1,11 @@
 This is the documentation for Amniotic. It covers installation and usage. For a general overview (including why
-anyone might want Amniotic in the first place) see [the project readme](https://link.frontmatter.ai/amniotic/readme).
+anyone might want Amniotic in the first place) see [the project readme](https://fmtr.link/amniotic/readme).
 
 # Installing
 
 The simplest way to install is as a Home Assistant Addon. To do that, click here:
 
-[![Open your Home Assistant instance and show the add add-on repository dialog with a specific repository URL pre-filled.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://link.frontmatter.ai/amniotic/addon-install)
+[![Open your Home Assistant instance and show the add add-on repository dialog with a specific repository URL pre-filled.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://fmtr.link/amniotic/addon-install)
 
 For all other ways to install, see the [the Installing Manually section](Installing%20Manually).
 
